@@ -54,6 +54,18 @@ I am currently developing my skills in Python, SQL, Excel and AI-assisted automa
 
 ## 🤝 Connect With Me
 
+## 📂 Featured Portfolio
+
+### [Executive Virtual Assistant Portfolio](https://github.com/Komal7861/virtual-assistant-portfolio)
+
+Explore practical samples of my work, including:
+
+- Customer-support email templates
+- Executive task and deadline tracker
+- Administrative support documentation
+- Data organization and spreadsheet work
+
+
 [LinkedIn](https://www.linkedin.com/in/komalhafeez6)
 
 <!--
